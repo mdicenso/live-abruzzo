@@ -15,3 +15,6 @@ prova-*
 
 .worktrees/
 .superpowers/
+
+# Impostazioni e stato locali di Claude Code (non del progetto)
+.claude/
